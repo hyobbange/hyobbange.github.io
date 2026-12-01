@@ -77,4 +77,4 @@ image: /assets/img/loto-box/icon.png
 - [ロト6（LOTO6）のご案内｜宝くじ公式サイト](https://www.takarakuji-official.jp/kuji/loto/loto6/)
 - [数字選択式宝くじ「ロト7」・「ロト6」の賞金を改定｜宝くじ公式サイト](https://www.takarakuji-official.jp/news/1701/04.html)
 
-<p class="muted"><a href="{{ '/loto-box/' | relative_url }}">ロトの箱について</a></p>
+<p class="muted"><a href="{{ '/loto-box/loto7-odds/' | relative_url }}">ロト7の当せん確率と当せん条件</a> · <a href="{{ '/loto-box/' | relative_url }}">ロトの箱について</a></p>

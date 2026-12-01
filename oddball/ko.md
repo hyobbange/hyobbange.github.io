@@ -28,6 +28,8 @@ image: /assets/img/oddball/icon.png
 
 <p><a href="{{ '/oddball/ko/swirl/' | relative_url }}"><b>가이드: 소용돌이 스테이지 공략 →</b></a></p>
 
+<p><a href="{{ '/oddball/ko/choosing-a-game/' | relative_url }}"><b>가이드: 다른그림찾기 앱 고르는 기준 5가지 →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/oddball/ko-1-packs.jpg' | relative_url }}" alt="팩 선택 화면" loading="lazy" width="540" height="1080">
   <img src="{{ '/assets/img/oddball/ko-2-village.jpg' | relative_url }}" alt="마을 맵의 군중" loading="lazy" width="540" height="1080">
