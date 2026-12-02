@@ -92,6 +92,6 @@ K는 측량 등급과 적용하는 규정(공공측량 작업규정 등)에 따�
 
 ### 왕복 측량에도 같은 방식을 쓰나요?
 
-왕복 측량은 가는 길과 오는 길의 높이 차를 비교(왕복차)해요. 이 내용은 따로 다룰게요.
+왕복 측량은 가는 길과 오는 길의 높이 차를 비교(왕복차)해요. 자세한 방법은 [왕복 수준측량 야장 쓰는 법]({{ '/levelbook/ko/there-and-back/' | relative_url }})에 정리해 두었어요.
 
 <p class="muted"><a href="{{ '/levelbook/ko/field-book-methods/' | relative_url }}">야장 기입법 종류</a> · <a href="{{ '/levelbook/ko/height-of-instrument/' | relative_url }}">기고식 야장 기입법</a> · <a href="{{ '/levelbook/ko/' | relative_url }}">야장 수첩 앱 소개</a></p>

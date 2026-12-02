@@ -32,6 +32,8 @@ image: /assets/img/levelbook/icon.png
 
 <p><a href="{{ '/levelbook/ko/closure-error/' | relative_url }}"><b>가이드: 레벨 측량 폐합 오차와 조정 방법 →</b></a></p>
 
+<p><a href="{{ '/levelbook/ko/there-and-back/' | relative_url }}"><b>가이드: 왕복 수준측량 야장 쓰는 법 →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/levelbook/ko-fieldbook.jpg' | relative_url }}" alt="BS, TP, IP, IH, GH 열과 검산 줄이 있는 야장 화면" loading="lazy" width="540" height="1171">
   <img src="{{ '/assets/img/levelbook/ko-list.jpg' | relative_url }}" alt="저장된 야장 목록 화면" loading="lazy" width="540" height="1171">

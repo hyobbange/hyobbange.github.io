@@ -92,6 +92,6 @@ Distance is common on flat routes; number of setups is common on steep routes wh
 
 ### Is it the same for there-and-back leveling?
 
-There-and-back leveling compares the height difference going out with the one coming back. That is a topic for another guide.
+There-and-back leveling compares the height difference going out with the one coming back. See [there-and-back leveling]({{ '/levelbook/there-and-back/' | relative_url }}) for a worked example.
 
 <p class="muted"><a href="{{ '/levelbook/field-book-methods/' | relative_url }}">Field book methods compared</a> · <a href="{{ '/levelbook/height-of-instrument/' | relative_url }}">Height of instrument method</a> · <a href="{{ '/levelbook/' | relative_url }}">About Surveying Leveling Field Notes</a></p>

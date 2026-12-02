@@ -46,7 +46,7 @@ image: /assets/img/stock-honey/icon.png
 
 네. 매수 가격이 지금 평단가보다 높으면 물타기 목록이 평단가를 **올리는** 방향으로 계산돼요. 오른 주식을 더 사서 비중을 늘릴 때 평단가가 얼마나 오르는지 미리 볼 수 있어요.
 
-물타기와 불타기를 같은 주식으로 비교한 글: [물타기와 불타기 차이]({{ '/stock-honey/ko/averaging-down-vs-up/' | relative_url }})
+물타기와 불타기를 같은 주식으로 비교한 글: [물타기와 불타기 차이]({{ '/stock-honey/ko/averaging-down-vs-up/' | relative_url }}) · 여러 번 나눠 살 때: [분할 매수 평단가 계산]({{ '/stock-honey/ko/split-buying/' | relative_url }})
 
 ## 수익률 계산
 
