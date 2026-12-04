@@ -19,6 +19,15 @@
   page: /keyring-gacha/
   google_play: https://play.google.com/store/apps/details?id=com.hfx.keyringgacha
   app_store: https://apps.apple.com/app/id6824445587
+- id: puzzle-club
+  name: { en: "Puzzle Club: Korean Word Pieces", ko: "퍼즐 클럽" }
+  tagline:
+    en: Rotate and move scattered pieces to complete a Korean word. (Korean only)
+    ko: 흩어진 조각을 돌리고 옮겨 한글 단어를 완성하는 퍼즐.
+  icon: /assets/img/puzzle-club/icon.png
+  page: /puzzle-club/
+  google_play: https://play.google.com/store/apps/details?id=com.hfx.dropk
+  app_store: https://apps.apple.com/app/id6781545397
 - id: lotto-box
   name: { en: "Lotto Box", ko: "로또 상자" }
   tagline:

@@ -180,3 +180,10 @@ th { background: var(--card); }
 .content > table td:first-child, .content > table th:first-child { min-width: 0; }
 /* 한국어는 낱말 중간에서 줄바꿈하지 않기 */
 html:lang(ko) body, [lang="ko"] { word-break: keep-all; }
+
+/* 관찰력 퀴즈: 글자 격자와 정답 펼치기 */
+.quiz-grid { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Noto Sans Mono CJK KR", monospace; font-size: 1.35rem; line-height: 1.5; letter-spacing: .12em; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; overflow-x: auto; margin: 8px 0 16px; }
+details.answer { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0 16px; }
+details.answer summary { cursor: pointer; font-weight: 600; }
+
+.figure { display: block; width: 100%; max-width: 540px; height: auto; margin: 8px 0 12px; border-radius: 12px; }

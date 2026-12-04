@@ -80,4 +80,4 @@ image: /assets/img/lotto-box/icon.png
 
 - [로또6/45 소개 · 동행복권](https://www.dhlottery.co.kr/lt645/intro)
 
-<p class="muted"><a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>
+<p class="muted"><a href="{{ '/lotto-box/auto-semi-manual/' | relative_url }}">로또 자동·반자동·수동 차이</a> · <a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>

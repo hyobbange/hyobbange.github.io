@@ -29,6 +29,8 @@ Unlike a still picture, this crowd **moves**: hundreds of characters walk around
 
 <p><a href="{{ '/oddball/choosing-a-game/' | relative_url }}"><b>Guide: how to choose a spot the difference game →</b></a></p>
 
+<p><a href="{{ '/oddball/observation-quiz/' | relative_url }}"><b>Quiz: 5 puzzles to spot the odd character out →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/oddball/en-1-packs.jpg' | relative_url }}" alt="Pack selection screen" loading="lazy" width="540" height="1080">
   <img src="{{ '/assets/img/oddball/en-2-village.jpg' | relative_url }}" alt="A crowd in the village map" loading="lazy" width="540" height="1080">
