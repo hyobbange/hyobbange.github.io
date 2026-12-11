@@ -34,6 +34,8 @@ A collection of calculators for trading stocks or cryptocurrencies. See your new
 
 <p><a href="{{ '/stock-honey/target-sell-price/' | relative_url }}"><b>Guide: target sell price from a target return →</b></a></p>
 
+<p><a href="{{ '/stock-honey/fees-and-tax/' | relative_url }}"><b>Guide: real profit after fees and tax →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/stock-honey/en-avg.jpg' | relative_url }}" alt="Average share price calculator screen" loading="lazy" width="540" height="960">
   <img src="{{ '/assets/img/stock-honey/en-avg-list.jpg' | relative_url }}" alt="Average price list showing required shares and cost for each target price" loading="lazy" width="540" height="960">

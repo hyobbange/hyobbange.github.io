@@ -79,4 +79,4 @@ From the design drawings. The 50.000 m and +1.0% here are only an example.
 
 No. The check uses ΣBS − ΣTP (turning point foresights) only.
 
-<p class="muted"><a href="{{ '/levelbook/height-of-instrument/' | relative_url }}">Height of instrument method</a> · <a href="{{ '/levelbook/closure-error/' | relative_url }}">Misclosure and adjustment</a> · <a href="{{ '/levelbook/' | relative_url }}">About Surveying Leveling Field Notes</a></p>
+<p class="muted"><a href="{{ '/levelbook/cross-section/' | relative_url }}">Cross-section leveling</a> · <a href="{{ '/levelbook/height-of-instrument/' | relative_url }}">Height of instrument method</a> · <a href="{{ '/levelbook/closure-error/' | relative_url }}">Misclosure and adjustment</a> · <a href="{{ '/levelbook/' | relative_url }}">About Surveying Leveling Field Notes</a></p>

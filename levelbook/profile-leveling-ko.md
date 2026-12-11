@@ -79,4 +79,4 @@ No.0의 계획고를 50.000m, 오르막 경사를 +1.0%(1m에 0.010m)로 정했�
 
 아니요. ΣBS − ΣTP(이기점 전시)만으로 검산해요.
 
-<p class="muted"><a href="{{ '/levelbook/ko/height-of-instrument/' | relative_url }}">기고식 야장 기입법</a> · <a href="{{ '/levelbook/ko/closure-error/' | relative_url }}">폐합 오차와 조정 방법</a> · <a href="{{ '/levelbook/ko/' | relative_url }}">야장 수첩 앱 소개</a></p>
+<p class="muted"><a href="{{ '/levelbook/ko/cross-section/' | relative_url }}">횡단측량 야장</a> · <a href="{{ '/levelbook/ko/height-of-instrument/' | relative_url }}">기고식 야장 기입법</a> · <a href="{{ '/levelbook/ko/closure-error/' | relative_url }}">폐합 오차와 조정 방법</a> · <a href="{{ '/levelbook/ko/' | relative_url }}">야장 수첩 앱 소개</a></p>

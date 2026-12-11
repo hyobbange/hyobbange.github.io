@@ -34,6 +34,8 @@ image: /assets/img/stock-honey/icon.png
 
 <p><a href="{{ '/stock-honey/ko/target-sell-price/' | relative_url }}"><b>가이드: 목표 수익률로 매도가 구하기 →</b></a></p>
 
+<p><a href="{{ '/stock-honey/ko/fees-and-tax/' | relative_url }}"><b>가이드: 수수료·세금 떼고 실제 수익 계산하기 →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/stock-honey/ko-avg.jpg' | relative_url }}" alt="평단가 계산 화면" loading="lazy" width="540" height="960">
   <img src="{{ '/assets/img/stock-honey/ko-avg-list.jpg' | relative_url }}" alt="평단가별 필요 주식 수와 필요 비용을 보여 주는 평단가 목록 화면" loading="lazy" width="540" height="960">

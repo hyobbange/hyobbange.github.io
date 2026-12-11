@@ -77,4 +77,4 @@ No. 100 falls 20% to 80, and 80 rising 20% is 96. You need a 25% rise to get bac
 
 This page only covers the math. The target is your own decision.
 
-<p class="muted"><a href="{{ '/stock-honey/split-buying/' | relative_url }}">Average price when buying in parts</a> · <a href="{{ '/stock-honey/averaging-down-vs-up/' | relative_url }}">Averaging down vs averaging up</a> · <a href="{{ '/stock-honey/' | relative_url }}">About Stock Honey Calculator</a> · This page explains the math only and is not investment advice.</p>
+<p class="muted"><a href="{{ '/stock-honey/fees-and-tax/' | relative_url }}">Real profit after fees and tax</a> · <a href="{{ '/stock-honey/split-buying/' | relative_url }}">Average price when buying in parts</a> · <a href="{{ '/stock-honey/averaging-down-vs-up/' | relative_url }}">Averaging down vs averaging up</a> · <a href="{{ '/stock-honey/' | relative_url }}">About Stock Honey Calculator</a> · This page explains the math only and is not investment advice.</p>

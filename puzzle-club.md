@@ -23,6 +23,8 @@ image: /assets/img/puzzle-club/icon.png
 
 <p><a href="{{ '/puzzle-club/hangul-pieces/' | relative_url }}"><b>가이드: 한글이 퍼즐 조각이 되는 방법 →</b></a></p>
 
+<p><a href="{{ '/puzzle-club/rotated-pieces/' | relative_url }}"><b>가이드: 돌려야 맞는 조각, 회전한 자모 알아보는 요령 →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/puzzle-club/ko-rotate.jpg' | relative_url }}" alt="돌아가 있는 자모 조각들을 돌려서 맞추는 화면" loading="lazy" width="540" height="960">
   <img src="{{ '/assets/img/puzzle-club/ko-snap.jpg' | relative_url }}" alt="조각을 움직여 제자리에 붙이는 화면" loading="lazy" width="540" height="960">

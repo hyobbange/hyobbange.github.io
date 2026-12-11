@@ -53,4 +53,4 @@ image: /assets/img/puzzle-club/icon.png
 
 네. 단어를 완성하면 뜻풀이를 보여 줘요.
 
-<p class="muted"><a href="{{ '/puzzle-club/' | relative_url }}">퍼즐 클럽 앱 소개</a></p>
+<p class="muted"><a href="{{ '/puzzle-club/rotated-pieces/' | relative_url }}">돌려야 맞는 조각, 회전한 자모 알아보는 요령</a> · <a href="{{ '/puzzle-club/' | relative_url }}">퍼즐 클럽 앱 소개</a></p>

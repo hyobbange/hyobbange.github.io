@@ -21,7 +21,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `oddball/observation-quiz*.md` | `/oddball/observation-quiz/`, `/oddball/{ko,ja,es,pt}/observation-quiz/` | 퀴즈: 같은 글자 속 다른 하나 찾기 5문제 (영·한·일·스·포. 문제 글자는 언어마다 다름, 정답은 `details`로 접음, 스타일 `.quiz-grid`) |
 | `oddball/play-with-kids*.md` | `/oddball/play-with-kids/`, `/oddball/{ko,ja,es,pt}/play-with-kids/` | 가이드: 아이와 함께 하는 숨은그림찾기, 힌트 쓰는 순서 (영·한·일·스·포. 교육 효과 주장 없음, 연령 등급 숫자는 쓰지 않음. 시간 제한으로 실패 없음 — 사용자 확인) |
 | `keyring-gacha.md` | `/keyring-gacha/` | 키링 가챠(`claude-apps/keyring-gacha`) 소개. 앱·스토어가 한국어만이라 한국어 페이지 하나 |
-| `puzzle-club.md`, `puzzle-club/hangul-pieces.md`, `assets/img/puzzle-club/` | `/puzzle-club/`, `/puzzle-club/hangul-pieces/` | 퍼즐 클럽(`com.hfx.dropk`, 소스 `hyobbange/puzzle_club`, Unity) 소개와 가이드: 한글이 퍼즐 조각이 되는 방법. 한국어만. 스크린샷은 Play 스토어 이미지, '무한' 조각 그림은 앱 이미지 MUHAN_1~3을 색칠해 만든 것 |
+| `puzzle-club.md`, `puzzle-club/hangul-pieces.md`, `puzzle-club/rotated-pieces.md`, `assets/img/puzzle-club/` | `/puzzle-club/`, `/puzzle-club/hangul-pieces/`, `/puzzle-club/rotated-pieces/` | 퍼즐 클럽(`com.hfx.dropk`, 소스 `hyobbange/puzzle_club`, Unity) 소개와 가이드: 한글이 퍼즐 조각이 되는 방법, 돌려야 맞는 조각(`puzzle-club/rotated-pieces.md`, 흔들리는 조각은 바른 방향 — 사용자 확인). 한국어만. 스크린샷은 Play 스토어 이미지, '무한' 조각 그림은 앱 이미지 MUHAN_1~3을 색칠해 만든 것 |
 | `lotto-box.md` | `/lotto-box/` | 로또 상자(`com.hfx.randombox`) 소개. 한국어만 |
 | `lotto-box/pension-720.md` | `/lotto-box/pension-720/` | 가이드: 연금복권 720+ 번호 구조·당첨 등수 (동행복권 공식 자료, 2026-11-15 확인) |
 | `lotto-box/lotto-645-odds.md` | `/lotto-box/lotto-645-odds/` | 가이드: 로또 6/45 등수별 당첨 확률과 조건 (동행복권 로또6/45 소개, 2026-11-20 확인) |
@@ -41,6 +41,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `stock-honey/crypto-average-price*.md` | `/stock-honey/crypto-average-price/`, `/stock-honey/ko/crypto-average-price/` | 가이드: 코인 평단가 계산하는 법, 소수 수량·금액으로 산 경우 (영·한. 거래소 이름·수수료율은 쓰지 않음, 앱에 금액 입력 칸이 없어 수량을 먼저 구하는 방법으로) |
 | `stock-honey/split-buying*.md` | `/stock-honey/split-buying/`, `/stock-honey/ko/split-buying/` | 가이드: 분할 매수 평단가, 같은 수량씩 vs 같은 금액씩 (영·한. 계산만, 투자 조언 없음) |
 | `stock-honey/target-sell-price*.md` | `/stock-honey/target-sell-price/`, `/stock-honey/ko/target-sell-price/` | 가이드: 목표 수익률로 매도가 구하기, 손실 뒤 본전 수익률 (영·한. 앱 수익 탭은 매도가→수익률이라 확인용으로 안내) |
+| `stock-honey/fees-and-tax*.md` | `/stock-honey/fees-and-tax/`, `/stock-honey/ko/fees-and-tax/` | 가이드: 수수료·세금 떼고 실제 수익, 본전 매도가 (영·한. 2026년 증권거래세율은 기재부 보도자료 + 사용자 확인, 영어판은 한국 세율을 예시로만. 수수료율 0.015%는 가정) |
 | `_includes/app-cta.html` | | 글 중간·끝의 앱 다운로드 상자 (`app`, `text`) |
 | `levelbook.md`, `levelbook/ko.md` | `/levelbook/`, `/levelbook/ko/` | 야장 수첩, 레벨북(`loof.utils.levelbook`, 소스 `hyobbange/levelbook`) 소개 (영·한) |
 | `levelbook/height-of-instrument*.md` | `/levelbook/height-of-instrument/`, `/levelbook/ko/height-of-instrument/` | 가이드: 기고식 야장 기입법 예제 (영·한) |
@@ -49,6 +50,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `levelbook/closure-error*.md` | `/levelbook/closure-error/`, `/levelbook/ko/closure-error/` | 가이드: 레벨 측량 폐합 오차와 거리 비례 조정 (영·한. 허용 오차 K는 규정마다 달라 계산 예시로만) |
 | `levelbook/there-and-back*.md` | `/levelbook/there-and-back/`, `/levelbook/ko/there-and-back/` | 가이드: 왕복 수준측량 야장과 왕복차·평균 표고 (영·한. 허용 왕복차 K는 계산 예시로만) |
 | `levelbook/profile-leveling*.md` | `/levelbook/profile-leveling/`, `/levelbook/ko/profile-leveling/` | 가이드: 종단측량 야장과 계획고·절성토 높이 (영·한. 측점 20m·No.2+10 표기는 현장마다 다를 수 있다고 명시) |
+| `levelbook/cross-section*.md` | `/levelbook/cross-section/`, `/levelbook/ko/cross-section/` | 가이드: 횡단측량 야장과 횡단면 (종단측량 글의 No.2에서 이어지는 예제, 영·한. 좌5·우10 표기는 현장마다 다를 수 있다고 명시) |
 | `levelbook/calculator*.md`, `_includes/levelbook-calc.html`, `assets/js/levelbook-calc.js` | `/levelbook/calculator/`, `/levelbook/ko/calculator/` | 웹 기고식 야장 계산기. 줄 상태·계산·검산은 앱 `lib/page/sheet/cubit/sheet_cubit.dart`와 같게, 소수는 정확 계산(BigInt). 앱이 바뀌면 함께 고친다 |
 | `_includes/store-links.html` | | `apps.yml`의 스토어 주소로 버튼 (비어 있으면 숨김) |
 | `404.md` | 없는 주소 | 안내 |
