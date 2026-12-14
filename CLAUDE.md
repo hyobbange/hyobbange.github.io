@@ -29,11 +29,13 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `lotto-box/pension-720-after-tax.md` | `/lotto-box/pension-720-after-tax/` | 가이드: 연금복권 1등 실수령액·20년 총액·세트 (동행복권 연금복권720+ 소개·당첨자 가이드, 2026-12-01 확인. 2등·보너스 22%는 사용자 확인) |
 | `lotto-box/auto-semi-manual.md` | `/lotto-box/auto-semi-manual/` | 가이드: 로또 자동·반자동·수동 차이 (동행복권 로또6/45 소개, 2026-12-04 확인. 용어는 '로또 용지' — 사용자 지정) |
 | `lotto-box/claim-prize.md` | `/lotto-box/claim-prize/` | 가이드: 로또 당첨금 받는 법, 등수별 지급처·준비물·기한 (동행복권 당첨자 가이드, 2026-12-09 확인. 인터넷 3등 구분·뒷면 서명은 사용자 확인, 페이코 전자 지급은 쓰지 않음) |
+| `lotto-box/pension-720-set.md` | `/lotto-box/pension-720-set/` | 가이드: 연금복권 세트 vs 낱장, 같은 5천 원의 등위별 확률 비교 (동행복권 연금복권720+ 소개 `/pt720/intro`, 2026-12-14 확인. 세트·낱장 비교는 공식 확률로 직접 계산) |
 | `loto-box.md` | `/loto-box/` | ロトの箱(`com.hfx.lotobox`, 소스 `hyobbange/loto_box`) 소개. 앱·스토어가 일본어만이라 일본어 페이지 하나 |
 | `loto-box/compare.md` | `/loto-box/compare/` | 가이드: 일본 숫자 선택식 복권 6종 비교 (宝くじ公式サイト 기준, 2026-11-16 확인. 공식 사이트가 작업 환경에서 봇 차단이라 공식 도메인 검색 + 계산으로 확인) |
 | `loto-box/loto6-odds.md` | `/loto-box/loto6-odds/` | 가이드: ロト6 당첨 확률과 조건 (宝くじ公式サイト 기준, 2026-11-23 확인, 공식 도메인 검색 + 계산) |
 | `loto-box/loto7-odds.md` | `/loto-box/loto7-odds/` | 가이드: ロト7 당첨 확률·조건·キャリーオーバー, 2025-02 상금 개정 (宝くじ公式サイト 기준, 2026-11-30 확인, 공식 도메인 검색 + 계산) |
 | `loto-box/numbers-types.md` | `/loto-box/numbers-types/` | 가이드: ナンバーズ 스트레이트·박스·세트·미니 (宝くじ公式サイト 기준, 2026-12-07 확인, 공식 도메인 검색 + 계산) |
+| `loto-box/bingo5-odds.md` | `/loto-box/bingo5-odds/` | 가이드: ビンゴ5 遊び方·ライン数別 当せん確率, 7ラインがない理由 (宝くじ公式サイト 기준, 2026-12-14 확인, 공식 도메인 검색 + 계산. マス 배치는 사용자 확인. 단위는 일본어 관례대로 '口') |
 | `stock-honey.md`, `stock-honey/ko.md` | `/stock-honey/`, `/stock-honey/ko/` | 주식허니 계산기(`com.hbb.stockhoney`, 소스 `hyobbange/stockhoney`) 소개 (영·한) |
 | `stock-honey/calculator.md`, `stock-honey/calculator-ko.md`, `_includes/stock-calc.html`, `assets/js/stock-calc.js`, `_data/stock_calc.yml` | `/stock-honey/calculator/`, `/stock-honey/ko/calculator/` | 웹 물타기·평단가·수익 계산기. 계산식은 앱 cubit과 같게 유지 (앱이 바뀌면 함께 고친다) |
 | `stock-honey/averaging-down-vs-up*.md` | `/stock-honey/averaging-down-vs-up/`, `/stock-honey/ko/averaging-down-vs-up/` | 가이드: 물타기와 불타기 차이 (같은 보유 주식으로 비교, 영·한. 계산만, 투자 조언 없음) |

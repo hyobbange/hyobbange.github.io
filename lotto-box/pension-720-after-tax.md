@@ -77,4 +77,4 @@ image: /assets/img/lotto-box/icon.png
 - [연금복권720+ 소개 · 동행복권](https://www.dhlottery.co.kr/pt720/intro)
 - [당첨자 가이드 · 동행복권](https://www.dhlottery.co.kr/guide/wnrGuide)
 
-<p class="muted"><a href="{{ '/lotto-box/pension-720/' | relative_url }}">연금복권 720+ 번호 구조</a> · <a href="{{ '/lotto-box/lotto-tax/' | relative_url }}">로또 당첨금 세금</a> · <a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>
+<p class="muted"><a href="{{ '/lotto-box/pension-720/' | relative_url }}">연금복권 720+ 번호 구조</a> · <a href="{{ '/lotto-box/pension-720-set/' | relative_url }}">세트 vs 낱장 비교</a> · <a href="{{ '/lotto-box/lotto-tax/' | relative_url }}">로또 당첨금 세금</a> · <a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>

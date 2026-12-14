@@ -28,6 +28,8 @@ image: /assets/img/loto-box/icon.png
 
 <p><a href="{{ '/loto-box/loto7-odds/' | relative_url }}"><b>ガイド：ロト7の当せん確率と当せん条件 →</b></a></p>
 
+<p><a href="{{ '/loto-box/bingo5-odds/' | relative_url }}"><b>ガイド：ビンゴ5の当せん確率と遊び方 →</b></a></p>
+
 <p><a href="{{ '/loto-box/numbers-types/' | relative_url }}"><b>ガイド：ナンバーズのストレート・ボックス・セット・ミニの違い →</b></a></p>
 
 <div class="shots">

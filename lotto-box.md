@@ -31,6 +31,8 @@ image: /assets/img/lotto-box/icon.png
 
 <p><a href="{{ '/lotto-box/pension-720-after-tax/' | relative_url }}"><b>가이드: 연금복권 1등 실수령액 →</b></a></p>
 
+<p><a href="{{ '/lotto-box/pension-720-set/' | relative_url }}"><b>가이드: 연금복권 세트 구매 vs 낱장 구매 →</b></a></p>
+
 <p><a href="{{ '/lotto-box/auto-semi-manual/' | relative_url }}"><b>가이드: 로또 자동·반자동·수동 차이 →</b></a></p>
 
 <p><a href="{{ '/lotto-box/claim-prize/' | relative_url }}"><b>가이드: 로또 당첨금 받는 법 →</b></a></p>
