@@ -27,6 +27,8 @@
     - 약관 영·한 v2: 제3조②가 없는 통지 조항(한글 "제27조 제1항", 영어 "Article 22")을 가리키던 것을 바로잡고 제23조(이용자에 대한 통지: 앱 안 공지·팝업·hfx.kr 게시) 추가
 - 2026-11-05 · 3단계 1~4: 도메인 인증 TXT, 가비아 DNS(A 4개·www CNAME·MX 유지), Custom domain 저장(`CNAME` 파일은 GitHub가 main에 커밋). Claude 확인: DNS 정상, `https://hfx.kr/`·`/privacy/`·`/privacy/ko/`·`/terms/`·`/app-ads.txt`(161줄)가 새 사이트로 응답. 인증서 발급·Enforce HTTPS(사용자) 뒤 다시 확인: `hfx.kr` Let's Encrypt 인증서(2027-02-03 만료, GitHub가 자동 갱신), 모든 페이지 200·없는 주소 404, MX 그대로
 - 2026-11-05 · `app-ads.txt`: 사용자가 준 현재 파일 161줄로 교체 (AdMob + 미디에이션 판매자)
+- 2026-12-12 · `app-ads.txt`: 사용자가 준 Liftoff(Vungle) 목록에서 없던 369줄 추가 (530줄)
+- 2026-12-15 · `app-ads.txt`: DT Exchange 도입. DT 공식 목록(https://www.digitalturbine.com/dt-app-ads.txt, 12-07 기준)에서 없던 316줄 추가 (DIRECT `fyber.com` 게시자 ID는 사용자가 알려 줌, 846줄). 안내: DT 문서 dt-fairbid/advanced-configurations/app-ads.txt
 - 2026-11-06 · App Store 버튼: Oddball(`id6818129344`)·키링 가챠(`id6824445587`) iOS 출시 확인, `_data/apps.yml`에 넣음 (첫 화면 카드·앱 소개 페이지)
 
 - 2026-11-15 · 앱 페이지 3개: 로또 상자(`/lotto-box/`, 한국어), 주식허니 계산기(`/stock-honey/`, 영·한), 야장 수첩(`/levelbook/`, 영·한). 스토어 문구·스크린샷 바탕. 검색 기초: `jekyll-sitemap`(sitemap.xml·robots.txt), 언어판 연결(hreflang), 정식 주소(canonical), 아이폰 App Store 배너(apple-itunes-app)
