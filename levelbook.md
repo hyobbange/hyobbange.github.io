@@ -37,6 +37,7 @@ Supports automatic calculation and checking of the height of instrument (HI) met
 <p><a href="{{ '/levelbook/profile-leveling/' | relative_url }}"><b>Guide: profile leveling, design grade and cut and fill →</b></a></p>
 
 <p><a href="{{ '/levelbook/cross-section/' | relative_url }}"><b>Guide: cross-section leveling left and right of the centerline →</b></a></p>
+<p><a href="{{ '/levelbook/practice/' | relative_url }}"><b>Practice: leveling field book problems with answers →</b></a></p>
 
 <div class="shots">
   <img src="{{ '/assets/img/levelbook/en-fieldbook.jpg' | relative_url }}" alt="Field book table with BS, TP, IP, IH and GH columns and a check row" loading="lazy" width="540" height="1171">

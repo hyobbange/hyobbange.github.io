@@ -37,6 +37,7 @@ image: /assets/img/levelbook/icon.png
 <p><a href="{{ '/levelbook/ko/profile-leveling/' | relative_url }}"><b>가이드: 종단측량 야장과 계획고·절성토 계산 →</b></a></p>
 
 <p><a href="{{ '/levelbook/ko/cross-section/' | relative_url }}"><b>가이드: 횡단측량 야장과 횡단면 그리기 →</b></a></p>
+<p><a href="{{ '/levelbook/ko/practice/' | relative_url }}"><b>연습 문제: 레벨 야장 계산 3문제와 풀이 →</b></a></p>
 
 <div class="shots">
   <img src="{{ '/assets/img/levelbook/ko-fieldbook.jpg' | relative_url }}" alt="BS, TP, IP, IH, GH 열과 검산 줄이 있는 야장 화면" loading="lazy" width="540" height="1171">

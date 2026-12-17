@@ -44,6 +44,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `stock-honey/split-buying*.md` | `/stock-honey/split-buying/`, `/stock-honey/ko/split-buying/` | 가이드: 분할 매수 평단가, 같은 수량씩 vs 같은 금액씩 (영·한. 계산만, 투자 조언 없음) |
 | `stock-honey/target-sell-price*.md` | `/stock-honey/target-sell-price/`, `/stock-honey/ko/target-sell-price/` | 가이드: 목표 수익률로 매도가 구하기, 손실 뒤 본전 수익률 (영·한. 앱 수익 탭은 매도가→수익률이라 확인용으로 안내) |
 | `stock-honey/fees-and-tax*.md` | `/stock-honey/fees-and-tax/`, `/stock-honey/ko/fees-and-tax/` | 가이드: 수수료·세금 떼고 실제 수익, 본전 매도가 (영·한. 2026년 증권거래세율은 기재부 보도자료 + 사용자 확인, 영어판은 한국 세율을 예시로만. 수수료율 0.015%는 가정) |
+| `stock-honey/us-stocks-exchange-rate*.md` | `/stock-honey/us-stocks-exchange-rate/`, `/stock-honey/ko/us-stocks-exchange-rate/` | 가이드: 미국(외화) 주식 달러·원화 평단가와 환율 효과 (영·한. 앱에 환율 기능 없음, '가격 × 환율'로 넣는 방법. 증권사 환율 기준은 단정하지 않음, 세금은 다루지 않음) |
 | `_includes/app-cta.html` | | 글 중간·끝의 앱 다운로드 상자 (`app`, `text`) |
 | `levelbook.md`, `levelbook/ko.md` | `/levelbook/`, `/levelbook/ko/` | 야장 수첩, 레벨북(`loof.utils.levelbook`, 소스 `hyobbange/levelbook`) 소개 (영·한) |
 | `levelbook/height-of-instrument*.md` | `/levelbook/height-of-instrument/`, `/levelbook/ko/height-of-instrument/` | 가이드: 기고식 야장 기입법 예제 (영·한) |
@@ -53,6 +54,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `levelbook/there-and-back*.md` | `/levelbook/there-and-back/`, `/levelbook/ko/there-and-back/` | 가이드: 왕복 수준측량 야장과 왕복차·평균 표고 (영·한. 허용 왕복차 K는 계산 예시로만) |
 | `levelbook/profile-leveling*.md` | `/levelbook/profile-leveling/`, `/levelbook/ko/profile-leveling/` | 가이드: 종단측량 야장과 계획고·절성토 높이 (영·한. 측점 20m·No.2+10 표기는 현장마다 다를 수 있다고 명시) |
 | `levelbook/cross-section*.md` | `/levelbook/cross-section/`, `/levelbook/ko/cross-section/` | 가이드: 횡단측량 야장과 횡단면 (종단측량 글의 No.2에서 이어지는 예제, 영·한. 좌5·우10 표기는 현장마다 다를 수 있다고 명시) |
+| `levelbook/practice*.md` | `/levelbook/practice/`, `/levelbook/ko/practice/` | 연습 문제: 기고식·승강식·폐합 오차 3문제와 풀이 (영·한, 풀이는 `details.answer`로 접음. 한국어판 FAQ에 큐넷 측량기능사 공개문제 안내 — 공개문제 있음은 사용자 확인) |
 | `levelbook/calculator*.md`, `_includes/levelbook-calc.html`, `assets/js/levelbook-calc.js` | `/levelbook/calculator/`, `/levelbook/ko/calculator/` | 웹 기고식 야장 계산기. 줄 상태·계산·검산은 앱 `lib/page/sheet/cubit/sheet_cubit.dart`와 같게, 소수는 정확 계산(BigInt). 앱이 바뀌면 함께 고친다 |
 | `_includes/store-links.html` | | `apps.yml`의 스토어 주소로 버튼 (비어 있으면 숨김) |
 | `404.md` | 없는 주소 | 안내 |
