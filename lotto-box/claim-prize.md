@@ -69,4 +69,4 @@ image: /assets/img/lotto-box/icon.png
 
 - [당첨자 가이드 · 동행복권](https://www.dhlottery.co.kr/guide/wnrGuide)
 
-<p class="muted"><a href="{{ '/lotto-box/lotto-tax/' | relative_url }}">로또 당첨금 세금</a> · <a href="{{ '/lotto-box/lotto-645-odds/' | relative_url }}">로또 6/45 등수별 당첨 확률</a> · <a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>
+<p class="muted"><a href="{{ '/lotto-box/lotto-tax/' | relative_url }}">로또 당첨금 세금</a> · <a href="{{ '/lotto-box/lotto-645-odds/' | relative_url }}">로또 6/45 등수별 당첨 확률</a> · <a href="{{ '/lotto-box/check-numbers/' | relative_url }}">로또 당첨번호 확인하는 법</a> · <a href="{{ '/lotto-box/' | relative_url }}">로또 상자 앱 소개</a> · 복권은 만 19세 이상만 살 수 있어요. 건전하게 즐겨 주세요.</p>

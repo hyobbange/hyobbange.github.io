@@ -54,4 +54,4 @@ image: /assets/img/puzzle-club/icon.png
 
 시간제한이 없으니 천천히 돌려 보세요. 막히면 뜻풀이·글자 수·첫소리·첫 글자·도움말 힌트를 쓸 수 있어요.
 
-<p class="muted"><a href="{{ '/puzzle-club/hangul-pieces/' | relative_url }}">한글이 퍼즐 조각이 되는 방법</a> · <a href="{{ '/puzzle-club/' | relative_url }}">퍼즐 클럽 앱 소개</a></p>
+<p class="muted"><a href="{{ '/puzzle-club/hangul-pieces/' | relative_url }}">한글이 퍼즐 조각이 되는 방법</a> · <a href="{{ '/puzzle-club/chosung-quiz/' | relative_url }}">초성 퀴즈 10문제</a> · <a href="{{ '/puzzle-club/' | relative_url }}">퍼즐 클럽 앱 소개</a></p>

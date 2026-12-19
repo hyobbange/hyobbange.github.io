@@ -37,6 +37,8 @@ image: /assets/img/lotto-box/icon.png
 
 <p><a href="{{ '/lotto-box/claim-prize/' | relative_url }}"><b>가이드: 로또 당첨금 받는 법 →</b></a></p>
 
+<p><a href="{{ '/lotto-box/check-numbers/' | relative_url }}"><b>가이드: 로또 당첨번호 확인하는 법 →</b></a></p>
+
 <div class="shots">
   <img src="{{ '/assets/img/lotto-box/ko-boxes.jpg' | relative_url }}" alt="45개의 상자 중 하나를 골라 여는 로또 번호 추첨 화면" loading="lazy" width="540" height="1205">
   <img src="{{ '/assets/img/lotto-box/ko-lotto-result.jpg' | relative_url }}" alt="로또 번호 6개 추첨 완료 화면" loading="lazy" width="540" height="1205">

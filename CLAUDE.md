@@ -21,7 +21,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `oddball/observation-quiz*.md` | `/oddball/observation-quiz/`, `/oddball/{ko,ja,es,pt}/observation-quiz/` | 퀴즈: 같은 글자 속 다른 하나 찾기 5문제 (영·한·일·스·포. 문제 글자는 언어마다 다름, 정답은 `details`로 접음, 스타일 `.quiz-grid`) |
 | `oddball/play-with-kids*.md` | `/oddball/play-with-kids/`, `/oddball/{ko,ja,es,pt}/play-with-kids/` | 가이드: 아이와 함께 하는 숨은그림찾기, 힌트 쓰는 순서 (영·한·일·스·포. 교육 효과 주장 없음, 연령 등급 숫자는 쓰지 않음. 시간 제한으로 실패 없음 — 사용자 확인) |
 | `keyring-gacha.md` | `/keyring-gacha/` | 키링 가챠(`claude-apps/keyring-gacha`) 소개. 앱·스토어가 한국어만이라 한국어 페이지 하나 |
-| `puzzle-club.md`, `puzzle-club/hangul-pieces.md`, `puzzle-club/rotated-pieces.md`, `assets/img/puzzle-club/` | `/puzzle-club/`, `/puzzle-club/hangul-pieces/`, `/puzzle-club/rotated-pieces/` | 퍼즐 클럽(`com.hfx.dropk`, 소스 `hyobbange/puzzle_club`, Unity) 소개와 가이드: 한글이 퍼즐 조각이 되는 방법, 돌려야 맞는 조각(`puzzle-club/rotated-pieces.md`, 흔들리는 조각은 바른 방향 — 사용자 확인). 한국어만. 스크린샷은 Play 스토어 이미지, '무한' 조각 그림은 앱 이미지 MUHAN_1~3을 색칠해 만든 것 |
+| `puzzle-club.md`, `puzzle-club/hangul-pieces.md`, `puzzle-club/rotated-pieces.md`, `puzzle-club/chosung-quiz.md`, `assets/img/puzzle-club/` | `/puzzle-club/`, `/puzzle-club/hangul-pieces/`, `/puzzle-club/rotated-pieces/`, `/puzzle-club/chosung-quiz/` | 퍼즐 클럽(`com.hfx.dropk`, 소스 `hyobbange/puzzle_club`, Unity) 소개와 가이드: 한글이 퍼즐 조각이 되는 방법, 돌려야 맞는 조각(`puzzle-club/rotated-pieces.md`, 흔들리는 조각은 바른 방향 — 사용자 확인), 초성 퀴즈 10문제(`puzzle-club/chosung-quiz.md`, 단어·뜻은 앱 스테이지 데이터, 뜻풀이는 표준국어대사전 또는 고려대 한국어대사전 중 하나 — 사용자 확인, 단어 수는 '200여 개'로 — 사용자 지정). 한국어만. 스크린샷은 Play 스토어 이미지, '무한' 조각 그림은 앱 이미지 MUHAN_1~3을 색칠해 만든 것 |
 | `lotto-box.md` | `/lotto-box/` | 로또 상자(`com.hfx.randombox`) 소개. 한국어만 |
 | `lotto-box/pension-720.md` | `/lotto-box/pension-720/` | 가이드: 연금복권 720+ 번호 구조·당첨 등수 (동행복권 공식 자료, 2026-11-15 확인) |
 | `lotto-box/lotto-645-odds.md` | `/lotto-box/lotto-645-odds/` | 가이드: 로또 6/45 등수별 당첨 확률과 조건 (동행복권 로또6/45 소개, 2026-11-20 확인) |
@@ -30,6 +30,7 @@ HFX Lab 공개 사이트. GitHub Pages(Jekyll)로 `main` 브랜치 루트를 그
 | `lotto-box/auto-semi-manual.md` | `/lotto-box/auto-semi-manual/` | 가이드: 로또 자동·반자동·수동 차이 (동행복권 로또6/45 소개, 2026-12-04 확인. 용어는 '로또 용지' — 사용자 지정) |
 | `lotto-box/claim-prize.md` | `/lotto-box/claim-prize/` | 가이드: 로또 당첨금 받는 법, 등수별 지급처·준비물·기한 (동행복권 당첨자 가이드, 2026-12-09 확인. 인터넷 3등 구분·뒷면 서명은 사용자 확인, 페이코 전자 지급은 쓰지 않음) |
 | `lotto-box/pension-720-set.md` | `/lotto-box/pension-720-set/` | 가이드: 연금복권 세트 vs 낱장, 같은 5천 원의 등위별 확률 비교 (동행복권 연금복권720+ 소개 `/pt720/intro`, 2026-12-14 확인. 세트·낱장 비교는 공식 확률로 직접 계산) |
+| `lotto-box/check-numbers.md` | `/lotto-box/check-numbers/` | 가이드: 로또 당첨번호 확인하는 법, 추첨 시각·회차별 조회·QR (동행복권 당첨자 가이드·로또6/45 소개, 2026-12-19 확인. 고객센터 번호는 쓰지 않음. 앱에 당첨 비교 기능 없음 — 사용자 확인) |
 | `loto-box.md` | `/loto-box/` | ロトの箱(`com.hfx.lotobox`, 소스 `hyobbange/loto_box`) 소개. 앱·스토어가 일본어만이라 일본어 페이지 하나 |
 | `loto-box/compare.md` | `/loto-box/compare/` | 가이드: 일본 숫자 선택식 복권 6종 비교 (宝くじ公式サイト 기준, 2026-11-16 확인. 공식 사이트가 작업 환경에서 봇 차단이라 공식 도메인 검색 + 계산으로 확인) |
 | `loto-box/loto6-odds.md` | `/loto-box/loto6-odds/` | 가이드: ロト6 당첨 확률과 조건 (宝くじ公式サイト 기준, 2026-11-23 확인, 공식 도메인 검색 + 계산) |
